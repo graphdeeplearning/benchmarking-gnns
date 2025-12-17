@@ -82,8 +82,9 @@
 
 ## 7. Leaderboards
 
-Full leaderboards coming soon on [paperswithcode.com](https://paperswithcode.com/paper/benchmarking-graph-neural-networks).
+Benchmarking graph neural networks involves multiple tasks (e.g., node classification, graph classification, link prediction).
 
+An external reference for benchmark summaries on node classification is available at [wizwand.com](https://www.wizwand.com/task/node-classificatio).
 
 <br>
 
